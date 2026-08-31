@@ -6,6 +6,10 @@ jobs:
     first-jobs:
         runs-on: ubuntu-latest
         steps:
+
+            - name: Checkout Repo
+            - uses: actions/checkout@v7
+            
             - name: Welcome Message
               run: echo "My first GitHub Actions Job"
             
